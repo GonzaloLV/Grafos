@@ -1,0 +1,1 @@
+Implementación de la estructura de datos de grafos en C#, permitiendo la creación y gestión de nodos y conexiones entre ellos, así como la ejecución de recorridos básicos para el análisis de relaciones entre vértices.
